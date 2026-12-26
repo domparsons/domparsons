@@ -23,8 +23,8 @@ function App() {
           <header className="space-y-1 border-b border-gray-200 pb-6">
             <h1 className="font-semibold">Dom Parsons</h1>
             <p className="text-gray-600">
-              Previously quant intern at Glencore. Joining Engine by Starling
-              in 2026.
+              Software engineer at Engine by Starling. Previously quant intern at
+              Glencore.
             </p>
           </header>
 
@@ -34,10 +34,10 @@ function App() {
             </h2>
             <div className="space-y-2">
               <WorkItem
-                title="Software Engineering Graduate"
+                title="Software Engineer Graduate"
                 company="Engine by Starling"
                 image={engineImage}
-                date="Starting Sep 2026"
+                date="Sep 2026 - Present"
               />
               <WorkItem
                 title="Quant Engineering Intern"
@@ -56,7 +56,7 @@ function App() {
             </div>
           </section>
 
-          <section className="mt-10">
+          <section>
             <h2 className="text-sm uppercase text-gray-500 tracking-wider mb-4">
               Projects
             </h2>
@@ -129,7 +129,7 @@ const WorkItem = ({
   date: string;
   description?: string;
 }) => (
-  <div className="rounded-xl px-3 py-2 -mx-3">
+  <div className="rounded-xl px-3 py-2 last:pb-1 -mx-3">
     <div className="flex justify-between items-center w-full">
       <div className="flex items-center space-x-4">
         <img src={image} alt={company} className="h-6 w-6" />
