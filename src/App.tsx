@@ -81,24 +81,6 @@ function App() {
 
           <section>
             <h2 className="text-sm uppercase text-gray-500 tracking-wider mb-4">
-              Experiments
-            </h2>
-            <div className="space-y-4 border-l border-gray-200 pl-4">
-              <ProjectItem
-                name="Ephemeral"
-                description="Native macOS journaling app where entries automatically delete after 7 days."
-                href="/ephemeral"
-              />
-              <ProjectItem
-                name="Digest"
-                description="CLI tool that fetches RSS feeds and ranks articles into a digest using a local LLM."
-                href="https://github.com/domparsons/digest"
-              />
-            </div>
-          </section>
-
-          <section>
-            <h2 className="text-sm uppercase text-gray-500 tracking-wider mb-4">
               Tech
             </h2>
             <p className="text-sm text-gray-700">
@@ -175,8 +157,8 @@ const ProjectItem = ({
 }) => (
   <a
     href={href}
-    target={href.startsWith("http") ? "_blank" : undefined}
-    rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+    target="_blank"
+    rel="noopener noreferrer"
     className="block py-1 rounded-md px-2 -mx-2 hover:bg-gray-100 transition"
   >
     <p className="text-gray-900 font-medium">{name}</p>
