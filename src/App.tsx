@@ -34,7 +34,7 @@ function App() {
             </h2>
             <div className="space-y-2">
               <WorkItem
-                title="Software Engineer"
+                title="Software Engineer Graduate"
                 company="Engine by Starling"
                 image={engineImage}
                 date="Sep 2026 - Present"
