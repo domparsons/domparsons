@@ -7,8 +7,6 @@ import { defineConfig } from "vite"
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: {
-    // Prefer the real sources over the old generated .js files beside them.
-    extensions: [".tsx", ".ts", ".mjs", ".js", ".jsx", ".json"],
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
