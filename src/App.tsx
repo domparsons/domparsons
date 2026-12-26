@@ -23,8 +23,8 @@ function App() {
           <header className="space-y-1 border-b border-gray-200 pb-6">
             <h1 className="font-semibold">Dom Parsons</h1>
             <p className="text-gray-600">
-              Previously quant intern at Glencore. Joining Engine by Starling
-              in 2026.
+              Software engineer at Engine by Starling. Previously quant intern at
+              Glencore.
             </p>
           </header>
 
@@ -37,7 +37,7 @@ function App() {
                 title="Software Engineering Graduate"
                 company="Engine by Starling"
                 image={engineImage}
-                date="Starting Sep 2026"
+                date="Sep 2026 - Present"
               />
               <WorkItem
                 title="Quant Engineering Intern"
