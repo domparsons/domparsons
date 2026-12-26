@@ -34,7 +34,7 @@ function App() {
             </h2>
             <div className="space-y-2">
               <WorkItem
-                title="Software Engineering Graduate"
+                title="Software Engineer"
                 company="Engine by Starling"
                 image={engineImage}
                 date="Sep 2026 - Present"
@@ -56,7 +56,7 @@ function App() {
             </div>
           </section>
 
-          <section className="mt-10">
+          <section>
             <h2 className="text-sm uppercase text-gray-500 tracking-wider mb-4">
               Projects
             </h2>
@@ -129,7 +129,7 @@ const WorkItem = ({
   date: string;
   description?: string;
 }) => (
-  <div className="rounded-xl px-3 py-2 -mx-3">
+  <div className="rounded-xl px-3 py-2 last:pb-1 -mx-3">
     <div className="flex justify-between items-center w-full">
       <div className="flex items-center space-x-4">
         <img src={image} alt={company} className="h-6 w-6" />
